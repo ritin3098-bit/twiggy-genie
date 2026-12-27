@@ -1,0 +1,43 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Twiggy Genie</title>
+<style>:root{color-scheme:light dark}body{font:16px/1.5 system-ui;max-width:60rem;margin:auto;padding:1rem}h1{color:#c2410c}
+main{display:flex;flex-wrap:wrap;gap:1.5rem}section{flex:2 1 20rem}aside{flex:1 1 14rem;border-left:4px solid #c2410c;padding-left:1rem}
+input,select,button{font:inherit;padding:.5rem;margin:.2rem 0}#log p{white-space:pre-wrap}details{opacity:.75;overflow:auto}[hidden]{display:none!important}.card{max-width:26rem;margin:auto;display:grid;gap:.8rem;padding:1.5rem;border:1px solid #8886;border-radius:14px}
+label{display:grid;font-size:.9rem}label input,label select{width:100%;box-sizing:border-box;border:1px solid #8888;border-radius:8px}
+#extra{display:grid;gap:.8rem}.two{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.tabs{display:flex}.tabs button{flex:1;background:none;border:0;border-bottom:2px solid #8884;color:inherit;cursor:pointer}
+.tabs button[aria-pressed=true]{border-color:#c2410c;font-weight:700}
+.primary{background:#c2410c;color:#fff;border:0;border-radius:8px;cursor:pointer}#err{color:#e5484d;margin:0}</style>
+<h1>Twiggy Genie</h1>
+<form id="auth" class="card" onsubmit="auth();return false">
+<div class="tabs"><button type="button" id="t-login" onclick="mode('login')">Log in</button><button type="button" id="t-signup" onclick="mode('signup')">Sign up</button></div>
+<label>Email<input id="email" type="email" required autocomplete="email"></label>
+<label>Password<input id="password" type="password" required minlength="8" placeholder="At least 8 characters"></label>
+<div id="extra">
+<div class="two"><label>Diet<select id="diet"><option value="veg">Vegetarian<option value="jain">Jain<option value="eggetarian">Eggetarian<option value="nonveg">Non-vegetarian</select></label>
+<label>City<select id="city"><option>Bengaluru<option>Mumbai<option>Delhi<option>Hyderabad<option>Chennai<option>Pune</select></label></div>
+<label>Allergens (optional)<input id="allergens" placeholder="peanut, dairy"></label>
+<label>Delivery address<input id="address" autocomplete="street-address"></label>
+<label>Usual budget per order (₹)<input id="budget" type="number" min="50" value="500"></label></div>
+<p id="err" role="alert"></p><button id="go" class="primary"></button></form>
+<main hidden><section><div id="log"></div><form onsubmit="send();return false"><input id="msg" size="30" placeholder="Spicy veg under ₹300"> <button>Send</button></form></section>
+<aside><button onclick="location.reload()">Log out</button><h2>Your cart</h2><div id="cart">Empty</div></aside></main>
+<script>
+let token;const $=i=>document.getElementById(i),H=()=>({"Content-Type":"application/json",Authorization:"Bearer "+token});
+const add=(tag,text,to=$('log'))=>{const e=document.createElement(tag);e.textContent=text;to.append(e);return e};
+let kind;function mode(k){kind=k;$('extra').hidden=k=='login';$('err').textContent='';
+$('go').textContent=k=='login'?'Log in':'Create account';['login','signup'].forEach(x=>$('t-'+x).setAttribute('aria-pressed',x==k))}
+mode('login');
+async function auth(){const b={};['email','password','diet','city','address','budget'].forEach(k=>b[k]=$(k).value);
+b.allergens=$('allergens').value.split(',').filter(x=>x.trim());$('go').disabled=true;$('err').textContent='';
+try{const r=await(await fetch('/api/'+kind,{method:'POST',headers:H(),body:JSON.stringify(b)})).json();
+if(r.error)throw Error(r.error.includes('UNIQUE')?'This email already has an account. Log in instead.':r.error);
+token=r.token;$('auth').hidden=true;document.querySelector('main').hidden=false;cart()}
+catch(e){$('err').textContent=e.message}finally{$('go').disabled=false}}
+async function cart(){const c=await(await fetch('/api/cart',{headers:H()})).json();$('cart').textContent='';
+c.items.forEach(i=>add('p',`${i.qty} × ${i.name} ₹${i.qty*i.price}`,$('cart')));add('b',c.items.length?'Total ₹'+c.total:'Empty',$('cart'))}
+async function send(){const m=$('msg').value;if(!m)return;$('msg').value='';add('p','You: '+m);
+const r=await fetch('/api/chat',{method:'POST',headers:H(),body:JSON.stringify({message:m})});
+const rd=r.body.getReader(),dec=new TextDecoder();let buf='';
+for(;;){const{done,value}=await rd.read();if(done)break;buf+=dec.decode(value,{stream:true});const lines=buf.split('\n');buf=lines.pop();
+for(const l of lines){const e=JSON.parse(l);if(e.type=='text')add('p','Genie: '+e.text);else{const d=add('details','');add('summary','Tool: '+e.name,d);add('pre',JSON.stringify(e,null,1),d)}cart()}}}
+</script>

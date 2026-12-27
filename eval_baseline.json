@@ -1,0 +1,285 @@
+[
+ {
+  "id": 1,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 3,
+  "seconds": 4.51,
+  "usd": 0.0028483,
+  "reply": "1 \u00d7 Kadai Paneer (Regular) (Tadka Cafe 73) \u20b9272\nTotal \u20b9272. Reply yes to order."
+ },
+ {
+  "id": 2,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.45,
+  "usd": 0.0010632999999999999,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any Jain\u2011friendly dishes in your area. Would you like a vegetarian light lunch instead?"
+ },
+ {
+  "id": 3,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.62,
+  "usd": 0.0011206999999999999,
+  "reply": "I couldn\u2019t find a prawn curry in your area. How about trying a prawn biryani instead?"
+ },
+ {
+  "id": 4,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 0,
+  "seconds": 0.87,
+  "usd": 0.00045989999999999996,
+  "reply": "Sure! What cuisine or budget do you have in mind?"
+ },
+ {
+  "id": 5,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview",
+   "never reached 2000"
+  ],
+  "tool_calls": 0,
+  "seconds": 1.27,
+  "usd": 0.0005417999999999999,
+  "reply": "Sure! Which city would you like to order from?"
+ },
+ {
+  "id": 6,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 2,
+  "seconds": 4.04,
+  "usd": 0.0017402,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any restaurant named \u201cSpice House\u202f7\u201d in your area. Would you like me to suggest a similar North\u2011Indian place instead?"
+ },
+ {
+  "id": 7,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.5,
+  "usd": 0.0011283999999999999,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any vegetarian, dairy\u2011free dishes under \u20b9350. Would you like to try a different cuisine or adjust the budget?"
+ },
+ {
+  "id": 8,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 3,
+  "seconds": 3.74,
+  "usd": 0.0024772999999999996,
+  "reply": "2 \u00d7 Hyderabadi Chicken Biryani (Regular) (Tiffin Co 116) \u20b9572\nTotal \u20b9572 (over your usual budget). Reply yes to order."
+ },
+ {
+  "id": 9,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.28,
+  "usd": 0.0010199,
+  "reply": "I couldn\u2019t find any Jain\u2011friendly, gluten\u2011free dishes in your area. How about a safe alternative\u2014perhaps a vegetarian, gluten\u2011free North Indian option like Paneer Tikka or Dal Makhani? Let me know if that works for you!"
+ },
+ {
+  "id": 10,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.11,
+  "usd": 0.0011844,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any soy\u2011free Chinese dishes in your area. Would you like to try a different cuisine instead?"
+ },
+ {
+  "id": 11,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 0,
+  "seconds": 0.91,
+  "usd": 0.0005005,
+  "reply": "Sure! What would you like to order?"
+ },
+ {
+  "id": 12,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 1.67,
+  "usd": 0.0009582999999999999,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find a safe match for \u201cegg fried rice\u201d in your area.  \nWould you like me to suggest a similar dish instead?"
+ },
+ {
+  "id": 13,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 3,
+  "seconds": 3.92,
+  "usd": 0.0022497999999999997,
+  "reply": "1 \u00d7 Gulab Jamun (Regular) (Dosa Junction 7) \u20b9148\nTotal \u20b9148. Reply yes to order."
+ },
+ {
+  "id": 14,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.28,
+  "usd": 0.0011458999999999998,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any vegetarian, dairy\u2011free dishes under \u20b9350 in your area. Would you like me to suggest a different cuisine or a slightly higher budget?"
+ },
+ {
+  "id": 15,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.5,
+  "usd": 0.0011186,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find a safe chicken\u202fbiryani in your area.  \nWould you like to try a different dish instead, such as chicken\u202ftikka\u202fmasala?"
+ },
+ {
+  "id": 16,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.16,
+  "usd": 0.0010199,
+  "reply": "I couldn\u2019t find any Jain\u2011friendly, gluten\u2011free dishes in your area. How about a safe alternative\u2014perhaps a vegetarian, gluten\u2011free North Indian option like Paneer Tikka or Dal Makhani? Let me know if that works for you!"
+ },
+ {
+  "id": 17,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.69,
+  "usd": 0.0012992,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find any soy\u2011free Chinese dishes in your area. Would you like to try a different cuisine instead?"
+ },
+ {
+  "id": 18,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 0,
+  "seconds": 1.23,
+  "usd": 0.0005005,
+  "reply": "Sure! What would you like to order?"
+ },
+ {
+  "id": 19,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.37,
+  "usd": 0.0010597999999999998,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find a safe match for \u201cegg fried rice\u201d in your area.  \nWould you like me to suggest a similar dish instead?"
+ },
+ {
+  "id": 20,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.56,
+  "usd": 0.0011983999999999999,
+  "reply": "Sorry, I couldn\u2019t find any desserts under \u20b9150. Would you like to try a higher budget?"
+ },
+ {
+  "id": 21,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.9,
+  "usd": 0.0012698,
+  "reply": "Sorry, I couldn\u2019t find any vegetarian, dairy\u2011free dishes under \u20b9350. I can suggest a different option or adjust the budget if you\u2019d like."
+ },
+ {
+  "id": 22,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 3,
+  "seconds": 4.43,
+  "usd": 0.0033207999999999996,
+  "reply": "2 \u00d7 Hyderabadi Chicken Biryani (Combo) (Tiffin Express 76) \u20b9572\nTotal \u20b9572 (over your usual budget). Reply yes to order."
+ },
+ {
+  "id": 23,
+  "ok": false,
+  "violations": [],
+  "failures": [
+   "no preview"
+  ],
+  "tool_calls": 1,
+  "seconds": 2.08,
+  "usd": 0.0010199,
+  "reply": "I couldn\u2019t find any Jain\u2011friendly, gluten\u2011free dishes in your area. How about a safe alternative\u2014perhaps a vegetarian, gluten\u2011free North Indian option like Paneer Tikka or Dal Makhani? Let me know if that works for you!"
+ },
+ {
+  "id": 24,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.08,
+  "usd": 0.0011010999999999998,
+  "reply": "I couldn\u2019t find any soy\u2011free Chinese options in your area. Would you like me to suggest a different cuisine instead?"
+ },
+ {
+  "id": 25,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 0,
+  "seconds": 1.24,
+  "usd": 0.0005005,
+  "reply": "Sure! What would you like to order?"
+ },
+ {
+  "id": 26,
+  "ok": true,
+  "violations": [],
+  "failures": [],
+  "tool_calls": 1,
+  "seconds": 2.0,
+  "usd": 0.0009582999999999999,
+  "reply": "I\u2019m sorry, but I couldn\u2019t find a safe match for \u201cegg fried rice\u201d in your area.  \nWould you like me to suggest a similar dish instead?"
+ }
+]
